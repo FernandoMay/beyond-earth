@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@aerospace/shared-types": "0.1.0",
-    "@stellar/stellar-sdk": "17.4.0"
+    "@stellar/stellar-sdk": "17.5.0"
   },
   "devDependencies": {
     "typescript": "5.9.3",
