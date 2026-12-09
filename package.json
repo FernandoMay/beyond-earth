@@ -39,7 +39,7 @@
     "@playwright/test": "^1.65.1",
     "@types/node": "24.10.0",
     "@types/pg": "^8.23.1",
-    "concurrently": "10.0.7",
+    "concurrently": "10.1.0",
     "pg": "^8.23.1",
     "prettier": "3.10.1",
     "tsx": "^4.21.0",
